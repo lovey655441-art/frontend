@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <H1>information_system</H1>
+    <form>
+    <div class="mb-3">
+        <label for="name"  class="form-label">Name</label>
+        <input type="text" id="name" class="form-control" placeholder="Enter your Name" autocomplete="name" required>
+        <p id="Nameerror"></p>
+    </div>
+      <div class="mb-3">
+        <label for="number"  class="form-label">Mobile Number</label>
+        <input type="tel" id="number" class="form-control" placeholder="Enter your Number" autocomplete="tel" required>
+        <p id="error"></p>
+    </div>
+      <div class="mb-3">
+        <label for="email"  class="form-label">email</label>
+        <input type="email" id="email" class="form-control" placeholder="Enter your email" autocomplete="email" required>
+        <P id="emailError"></P>
+    </div>
+      <div class="mb-3">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea id="message" class="form-control" rows="3" placeholder="Enter your message" autocomplete="message" required></textarea>
+                    <p id="messageerror"></p>
+                </div>
+                 <button type="submit" class="btn btn-primary w-100" id="submit">Submit</button>
+    <p id="submitError"></p>
+    </form>
+        <div class="container mt-5">
+
+    <div class="header">
+        <h1>Contact Management</h1>
+
+        <button class="add-btn">
+            + Add Information
+        </button>
+    </div>
+
+    <table class="table table-bordered mt-4">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Number</th>
+                <th>Email</th>
+                <th>Message</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="tableBody">
+        </tbody>
+    </table>
+
+</div>
+<script src="vaildation.js"></script>
+</body>
+</html>
