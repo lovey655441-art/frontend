@@ -8,11 +8,12 @@ body {
     font-family: Arial, sans-serif;
 }
 
-h1 {
+.id h1 {
     text-align: center;
-    color: #243b53;
-    margin-top: 30px;
-    margin-bottom: 25px;
+    color: #0e0e0e;
+      font-size: 25px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 
@@ -56,6 +57,18 @@ form button:hover {
     background-color: #1d4ed8;
 }
 
+.Edit-btn{
+        background-color: #007BFF;
+    width: 76px;
+    height: 32px;
+    border-radius: 5px;
+}
+.delete-btn{
+    background-color: red;
+    width: 76px;
+    height: 32px;
+    border-radius: 5px;
+}
 
 
 .container {
@@ -148,10 +161,25 @@ form button:hover {
     color: red;
     line-height: 2.3;
 }
+#submitError{
+    font-size: 11px;
+    padding-left: 1px;
+    margin: 1px;
+    color: red;
+    line-height: 2.3;
+}
+.modal-content {
+    background: transparent !important;
+    border: none !important;
+}
 
-@media (max-width: 600px) {
+.modal-body {
+    padding: 0 !important;
+}
+
+@media (400px <= width <= 1200px) {
     .header {
-        gap: 12px;
+        gap: 14px;
         align-items: flex-start;
     }
 
@@ -170,5 +198,8 @@ form button:hover {
 
     .table {
         min-width: 650px;
+    }
+    .delete-btn{
+        gap:"100"
     }
 }
